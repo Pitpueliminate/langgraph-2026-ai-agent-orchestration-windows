@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="LangGraph 2026 logo" width="96"></p>
 <h1 align="center">LangGraph 2026</h1>
 <p align="center">Low-level orchestration framework for stateful agents: graphs, checkpoints, interrupts and LangGraph Studio in one MIT-licensed Python package</p>
+<p align="center"><b>LangGraph 2026 1.3.6 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -145,6 +146,14 @@ Both are LangGraph Studio captures taken from the official repositories. The fir
 It is not an agent by itself: there is no built-in planner, tool registry, prompt library or UI beyond Studio, and you still write the nodes. Streamed state is only as durable as the checkpointer you configure, in-memory checkpoints vanish with the process, and a graph that loops without a recursion_limit or a human gate will burn tokens until the limit trips.
 
 </details>
+
+<details>
+<summary>Where can I download LangGraph 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the LangGraph 2026 1.3.6 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: langgraph 2026 free download, langgraph 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

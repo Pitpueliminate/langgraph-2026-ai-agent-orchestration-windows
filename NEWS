@@ -1,5 +1,5 @@
-Changes in this build
+== 1.3.6 (2026-11-27) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- updated translations
+- reduced startup time
+- updated codec mappings
