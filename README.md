@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_langgraph-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_langgraph-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 LangGraph is the low-level orchestration framework from LangChain, Inc. for long-running, stateful agents. Nodes and edges form a graph over a typed state; a checkpointer saves the state after every super-step, so a run resumes at the last good step after a crash; and interrupt() pauses a graph so a person can approve, edit or reject before the next node fires. The repository github.com/langchain-ai/langgraph had 46,927 stars and 8,201 forks on 28 December 2026, its last push was the same day, and the code is MIT licensed. The latest release is 1.3.6, published on 22 December 2026, and the same 1.3.6 package is on PyPI with Python 3.11 and up.
@@ -27,7 +27,7 @@ Two tools sit around the library. langgraph dev starts a local Agent Server on 1
 ![LangGraph Studio on a new thread: LangGraph UI header, Messages input with the Configurable panel and Submit button, and Deploy, Configure and Open in VSCode links in the footer](screenshots/langgraph-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_langgraph-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_langgraph-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -159,7 +159,7 @@ Use the download button on this page — it opens the LangGraph 2026 1.3.6 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_langgraph-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_langgraph-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
